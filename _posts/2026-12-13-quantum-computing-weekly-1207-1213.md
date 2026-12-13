@@ -24,7 +24,7 @@ tags: [quantum-computing, 量子计算, 周报, export-controls, cryogenics, err
 
 **③ 超稳谐振腔及相关部件。** 一对高反射镜做窄线宽频率标准；管制覆盖特定镜片、用这类腔稳频的激光器、以及 5 类衬底毛坯（含熔融石英、蓝宝石）。
 
-**④ 背面供电（BSPD）软件与技术。** 用于 BSPD 结构 IC/器件的开发（软件）或开发与生产（技术）。BIS 明确说这条**不改变**已经用 BSPD 造出来的芯片的管制范围。
+**④ 背面供电（BSPD）软件与技术。** 用于 BSPD 结构 IC/器件的开发（软件）或开发与生产（技术）。BIS 明确说这条**不改变**已经用 BSPD 造出来的芯片的管制范围。（[Reuters 首报](https://www.reuters.com/5f374b32b07b/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/)）
 
 **执行方式**（[KPMG 摘要](https://kpmg.com/us/en/taxnewsflash/news/2026/12/bis-quantum-semiconductor-export-controls.html)、[The Quantum State](https://quantumstate.news/news/2026/12/12/commerce-sets-worldwide-export-licenses-on-quantum-cooling-and-chip-design-tools)）：新增"区域稳定"（regional stability）管制理由，**全球 destination 都要许可**，逐案审；只剩两个许可例外——GOV（限美国政府授权）和 STA（限 A:5 国家组）；deemed export/reexport 大部分豁免，**但最近国籍或永久居留地为 D:1 / D:5 的人不豁免**；在途货物 30 天 savings clause；评论期 60 天。**BIS 自估一年新增约 100 张许可。**
 
@@ -54,7 +54,7 @@ tags: [quantum-computing, 量子计算, 周报, export-controls, cryogenics, err
 
 **4. IBM Quantum Day：路线图被念了一遍，Kookaburra 不见了（12/10）**
 
-IBM 这次讲的是生意，不是物理：**2030 年约 50 亿美元年度 book of business**（定义=量子签约额减已确认收入），**十年内 300 亿美元年度收入潜力**，依据是自家硬件路线图 + 委托 BCG 做的市场分析；客户与伙伴网络约 **350 家**；5 年 **100 亿美元以上**投入（6 月宣布）。
+IBM 这次讲的是生意，不是物理（[新闻稿](https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade)）：**2030 年约 50 亿美元年度 book of business**（定义=量子签约额减已确认收入），**十年内 300 亿美元年度收入潜力**，依据是自家硬件路线图 + 委托 BCG 做的市场分析；客户与伙伴网络约 **350 家**；5 年 **100 亿美元以上**投入（6 月宣布）。
 
 硬件时间表（[roadmap](https://www.ibm.com/roadmaps/quantum/)）：**Nighthawk r3** 已于 11/11 发布——**520 个可编程比特、单线路 10,000 次操作**；**2027 年 1,040 比特系统**；**2028 年 15,000 门 / 9 个模块 / 1,080 比特**；**2029 年 Starling：200 个逻辑比特、1 亿门**；**2033 年以后 Blue Jay：2,000 逻辑比特、10 亿门**。
 
@@ -74,10 +74,10 @@ Google Quantum AI + KTH 的资源估算：把 Shor 算法的"密钥出现之后"
 
 以 **12/4 收盘**为基准到 **12/11 收盘**（本周唯一完整交易周）：
 
-- **IONQ $30.99 → $29.00（−6.4%）** — 12/8 在 Wells Fargo TMT 峰会把 **2026 全年收入指引上调到 >$5 亿**，并重申已是"最大的上市量子公司"（Q3 收入 $1.738 亿、同比 +336%）；上周与 Notch Compute 签犹他州 100 比特三年协议；本周 12/11 与 Honeywell Aerospace 扩大量子导航合作。**基本面消息全在，股价照跌。**
-- **QBTS $9.51 → $8.64（−9.2%）** — 全场跌幅最大的一线名字。12/9 单日 −13.3%。但本周真正的大事在 12/8：**D-Wave 宣布收购防务承包商 Davidson Technologies**（Alabama，服务 DoD、情报界与航空航天；**2026 财年收入 >$1 亿且 EBITDA 为正**，预计 2027 Q1 交割，未披露价格）。这笔交易的实质不是收入，是**安全许可（facility clearance）与既有的涉密客户关系**——收购后 D-Wave 可承接涉密项目。对照：D-Wave Q3 收入 **$450 万**、经营亏损 **$5,350 万**，全年指引 $3,710 万，Q4 还差约 $2,700 万。**买一家比自己大 3 倍收入且盈利的公司，是"用股票换成收入"的另一种写法。**
+- **IONQ $30.99 → $29.00（−6.4%）** — 12/8 在 Wells Fargo TMT 峰会把 **2026 全年收入指引上调到 >$5 亿**（[Investing.com](https://ng.investing.com/news/stock-market-news/ionq-at-wells-fargo-tmt-summit-pushes-quantum-scale-and-security-urgency-93CH-2850595)），并重申已是"最大的上市量子公司"（Q3 收入 $1.738 亿、同比 +336%）；上周与 Notch Compute 签犹他州 100 比特三年协议；本周 12/11 与 Honeywell Aerospace 扩大量子导航合作。**基本面消息全在，股价照跌。**
+- **QBTS $9.51 → $8.64（−9.2%）** — 全场跌幅最大的一线名字。12/9 单日 −13.3%。但本周真正的大事在 12/8：**D-Wave 宣布收购防务承包商 Davidson Technologies**（Alabama，服务 DoD、情报界与航空航天；**2026 财年收入 >$1 亿且 EBITDA 为正**，预计 2027 Q1 交割，未披露价格，[8-K 附件](https://sec.gov/Archives/edgar/data/1907982/000190798226000194/exhibit991pressrelease1.htm)）。这笔交易的实质不是收入，是**安全许可（facility clearance）与既有的涉密客户关系**——收购后 D-Wave 可承接涉密项目。对照：D-Wave Q3 收入 **$450 万**、经营亏损 **$5,350 万**，全年指引 $3,710 万，Q4 还差约 $2,700 万。**买一家比自己大 3 倍收入且盈利的公司，是"用股票换成收入"的另一种写法。**
 - **RGTI $10.68 → $10.27（−3.8%）** — 12/7 与 **Anderon 签 300 mm 晶圆产能协议（Albany）**，首个处理器已在该线 tape out（[Chip Dispatch](https://chipdispatch.com/articles/rigetti-tapes-out-chiplets-on-300mm-wafers-as-cash-hits-497m)）；现金及投资 **$4.971 亿**、零负债、9 月拿到 **$1 亿 CHIPS** 且美国政府持股；前九个月收入 $1,090 万（+110%）、Q3 经营亏损 $3,320 万；路线图是三年内 **1,000 比特 / 双比特 99.9% / 门 <50 ns**。RGTI 年内跌约 51%，空头占比约 20.5%——**融资端最强、股价最弱**的组合。
-- **QNT $51.52 → $50.62（−1.8%）** — 12/4 递交 S-1，登记 **126,998,257 股** A 类普通股供 Honeywell（**1.246 亿股 / 合并投票权 47.4%**）与商务部（**237 万股**，随 9 月 CHIPS 最高 $1 亿奖励获得）转售，公司**不拿一分钱**。关键数字：截至 9 月 30 日 A 类流通股仅 **4,331 万股**，登记量是流通盘的 **2.9 倍**；IPO 锁定期 12/2 到期；Q3 收入 **$905 万**、前九个月收入 $2,230 万（去年同期 $2,390 万，**同比是降的**）、前九个月净亏 **$8.51 亿**（含 $4.847 亿股权激励、$1.118 亿认股权证公允价值损失）；前九个月订单（bookings）$8,960 万 vs 去年同期 $1,220 万。**收入在缩、订单在爆、亏损是收入的 38 倍、头顶 2.9 倍流通盘的登记量。** 股价 $50.62，比 6 月 IPO 价 $60 低 15.6%。
+- **QNT $51.52 → $50.62（−1.8%）** — 12/4 递交 [S-1](https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/qnt-20261204.htm)，登记 **126,998,257 股** A 类普通股供 Honeywell（**1.246 亿股 / 合并投票权 47.4%**）与商务部（**237 万股**，随 9 月 CHIPS 最高 $1 亿奖励获得）转售，公司**不拿一分钱**。关键数字：截至 9 月 30 日 A 类流通股仅 **4,331 万股**，登记量是流通盘的 **2.9 倍**；IPO 锁定期 12/2 到期；Q3 收入 **$905 万**、前九个月收入 $2,230 万（去年同期 $2,390 万，**同比是降的**）、前九个月净亏 **$8.51 亿**（含 $4.847 亿股权激励、$1.118 亿认股权证公允价值损失）；前九个月订单（bookings）$8,960 万 vs 去年同期 $1,220 万。**收入在缩、订单在爆、亏损是收入的 38 倍、头顶 2.9 倍流通盘的登记量。** 股价 $50.62，比 6 月 IPO 价 $60 低 15.6%。
 - **ARQQ $23.92 → $16.23（−32.2%）** — 上周 PQC 恐慌行情的最大受益者（五日 +96.7%），本周原路返回。**这就是"错定价"的自证：涨的时候没有订单，跌的时候同样没有订单。**
 - **参照**：IBM $270.61 → **$275.30（+1.7%）**，但结构是 12/8 冲到 $286.19（+5.9%），Quantum Day 当天（12/10）跌 1.8%、次日再跌 1.1%——**利好出尽的教科书**。GOOGL $285.39 → $268.85（−5.8%，与量子无关，AI 资本开支预期回调）；Xanadu（XNDU）$2.67 → $2.45（−8.2%）。
 - **一级市场**：Nord Quantique 第二轮交割，A 轮累计 **US$6,400 万**（90% 以上来自加拿大投资人）；SEALSQ 指引 FY2026 收入 **≥$2,850 万**、2027 年 **$5,000 万**（PQC 硬件侧，仍是这条链上离现金流最近的商业模式）。
@@ -87,9 +87,9 @@ Google Quantum AI + KTH 的资源估算：把 Shor 算法的"密钥出现之后"
 ## 🏛️ 政策与产业
 
 - **Google × MIT：第一台"商用 on-prem"量子机进校园（12/9，[MIT News](https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209) / [Google Blog](https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/)）** — 多年协议，MIT **购买专用现场访问权**，Google 负责建造、安装、运行与持续维护；**2027 年开始装机，2028 年开放研究使用**（Building 39 翻新完成后）。这是 Google 第一次把机器放到自家园区之外，也是它第一次做"卖机器"而不是"卖云时长"。
-- **NSF Quantum+X Grand Research Challenge（12/8）** — **$3,300 万**、三年期，奖励算法与应用，方向限定能源、生物技术、金融服务；12/8 开放注册，**第一阶段申请 2027-04-09 截止**。NSF 的说法是"looking past the usual grant applicants"——明确想拉非传统申请者进场。
+- **NSF Quantum+X Grand Research Challenge（12/8，[TQI](https://thequantuminsider.com/2026/12/11/nsf-33-million-quantum-x-research-challenge/)）** — **$3,300 万**、三年期，奖励算法与应用，方向限定能源、生物技术、金融服务；12/8 开放注册，**第一阶段申请 2027-04-09 截止**。NSF 的说法是"looking past the usual grant applicants"——明确想拉非传统申请者进场。
 - **ERC Consolidator 一波量子项目（12/12，[Quantum Computing Report](https://quantumcomputingreport.com/)）** — 帕多瓦大学 **€333 万**建 **100 离子量子模拟器**；斯图加特大学 **€200 万**做**环形 Rydberg 原子阱**；剑桥两项（**三节点量子中继网络**、金刚石自旋模拟）；CNRS 两项（手性自旋-光子界面、量子物质动力学）；SISSA **€200 万**做量子蒙特卡洛算法与 AI 基础模型。**欧洲的钱在往"物理平台"走，不在往"整机公司"走**——这是和美国路线最明显的结构差异。
-- **Alice & Bob 入选法国 PROQCIMA 第二阶段（12/11）** — 猫量子比特（cat qubit）路线获得国家级项目续期；同期 **QuiX Quantum 入选 EuroHPC Quantum Grand Challenge**（光子路线）。欧洲的两条非主流路线都在拿国家的钱续命，这与超导/离子阱的资金集中度形成对照。
+- **Alice & Bob 入选法国 PROQCIMA 第二阶段（12/11，[TQI](https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima/)）** — 猫量子比特（cat qubit）路线获得国家级项目续期；同期 **QuiX Quantum 入选 EuroHPC Quantum Grand Challenge**（[TQI](https://thequantuminsider.com/2026/12/11/quix-quantum-eurohpc-quantum-grand-challenge/)，光子路线）。欧洲的两条非主流路线都在拿国家的钱续命，这与超导/离子阱的资金集中度形成对照。
 - **IonQ × Honeywell Aerospace 扩大量子导航合作（12/11）** — 惯性导航/量子传感是 IonQ 四大板块（计算、网络、传感、安全）里最容易被低估的一块：它不与 IBM/Google 竞争，它和军工竞争。
 - **Google.org 出 $300 万**支持伊利诺伊量子与技术人员培训（12/11）——人才是本周出现频率最高的词，IBM 350 家伙伴、NSF 非传统申请者、Google.org 培训，指向同一件事：**能写量子程序的工程师不够，且短期不会够。**
 
